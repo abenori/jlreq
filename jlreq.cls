@@ -2281,6 +2281,7 @@
     \fi
     % \jlreq@tempdimaの利用ここまで
   \fi
+  \nobreak
   \jlreq@ifgluezero\jlreq@tempskipc{}{\vskip\jlreq@tempskipc\relax}%
   \ifx r\jlreq@maeakitype\prevdepth=-1000pt\fi
   % \jlreq@tempdimb, \jlreq@tempdimcに出力対称の高さを深さを代入

@@ -593,7 +593,7 @@ This package is distributed under the BSD 2-Clause License. See [LICENSE](LICENS
     - Fixed: tfm files are mixed into the list of vf files in Makefile.
 * 2025-03-16
     - Improved compatibility with the hyperref package.
-    - Adjusted the depth and height of side notes to match the surrounding text.
+    - Adjusted the depth and height of warichu to match the surrounding text.
     - Changed the placement of `\addcontentsline` in heading commands.
     - Modified the default values for spacing around theorem environments and the font of headings.
 * 2026-07-17
@@ -603,6 +603,11 @@ This package is distributed under the BSD 2-Clause License. See [LICENSE](LICENS
     - Changed the float placement settings.
     - Fixed: `\SetBlockHeadingSpaces` did not clear existing settings.
     - Fixed some bugs.
+* 2026-12-22
+    - Fixed: side notes were placed one line lower when `sidenote_type=symbol`.
+    - Fixed: `endnote_position=_<heading name>` did not work.
+    - Fixed: a page break could occur just before a block heading.
+    - jlreq-complements: Fixed the order in which the default settings of theorem environments are applied.
 
 --------------
 Noriyuki Abe

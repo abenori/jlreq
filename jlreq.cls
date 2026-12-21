@@ -3815,9 +3815,9 @@
 \let\@makeendmark=\@makefnmark
 
 \cs_new:Nn \g__jlreq_endnote_hook_beforeheading:n {}
-\cs_set:Ne \g__jlreq_hook_beforeheading:n { 
-  \exp_not:o { \g__jlreq_hook_beforeheading:n {#1} }
-  \exp_not:n { \g__jlreq_endnote_hook_beforeheading:n {#1} }
+\exp_args:NNo \cs_set:Nn \g__jlreq_hook_beforeheading:n {
+  \g__jlreq_hook_beforeheading:n {#1}
+  \g__jlreq_endnote_hook_beforeheading:n {#1}
 }
 % \theendnoteの出力を仕込む
 \keys_define:nn { jlreqsetup } {
